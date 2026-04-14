@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Networks | Deployment Hub</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #171d2b 100%);
+            color: #ffffff;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 600px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #64ffda, #42a5f5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p {
+            color: #a0aec0;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        .links {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        a {
+            display: block;
+            text-decoration: none;
+            padding: 15px 20px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        a.app-btn {
+            background: rgba(100, 255, 218, 0.1);
+            color: #64ffda;
+            border: 1px solid rgba(100, 255, 218, 0.3);
+        }
+
+        a.app-btn:hover {
+            background: #64ffda;
+            color: #0a0a0a;
+            box-shadow: 0 0 20px rgba(100, 255, 218, 0.5);
+        }
+
+        a.docs-btn {
+            background: rgba(66, 165, 245, 0.1);
+            color: #42a5f5;
+            border: 1px solid rgba(66, 165, 245, 0.3);
+        }
+
+        a.docs-btn:hover {
+            background: #42a5f5;
+            color: #0a0a0a;
+            box-shadow: 0 0 20px rgba(66, 165, 245, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Graphix3D Network</h1>
+        <p>Select your destination to proceed.</p>
+        <div class="links">
+            <a href="./app/index.html" class="app-btn">💎 Launch App</a>
+            <a href="./docs/index.html" class="docs-btn">📚 API Documentation</a>
+            <a href="./examples/index.html" class="sandbox-btn" style="grid-column: span 2; background: rgba(255, 193, 7, 0.1); color: #ffc107; border: 1px solid rgba(255, 193, 7, 0.3);">💡 Configurations Sandbox</a>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html><html class="default" lang="en" data-base="./"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>Graphix3D API - v1.0.0</title><meta name="description" content="Documentation for Graphix3D API"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="assets/style.css"/><link rel="stylesheet" href="assets/highlight.css"/><script defer src="assets/main.js"></script><script async src="assets/icons.js" id="tsd-icons-script"></script><script async src="assets/search.js" id="tsd-search-script"></script><script async src="assets/navigation.js" id="tsd-nav-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar"><div class="tsd-toolbar-contents container"><a href="index.html" class="title">Graphix3D API - v1.0.0</a><div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/><ul role="listbox" id="tsd-search-results"></ul><div id="tsd-search-status" aria-live="polite" aria-atomic="true"><div>Preparing search index...</div></div></dialog><a href="#" class="tsd-widget menu" id="tsd-toolbar-menu-trigger" data-toggle="menu" aria-label="Menu"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg></a></div></header><div class="container container-main"><div class="col-content"><div class="tsd-page-title"><h1>Graphix3D API - v1.0.0</h1></div><div class="tsd-panel tsd-typography"><h1 id="graphix3d" class="tsd-anchor-link">Graphix3D<a href="#graphix3d" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h1>
+<h2 id="prerequisites" class="tsd-anchor-link">Prerequisites<a href="#prerequisites" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Make sure you have the following installed on your system:</p>
+<ul>
+<li><a href="https://nodejs.org/">Node.js</a> (v16 or higher)</li>
+<li><a href="https://www.npmjs.com/">npm</a> (included with Node.js)</li>
+</ul>
+<p>Additionally, if you are using VS Code, it is recommended to install the following extensions:</p>
+<ul>
+<li><a href="https://jestjs.io/">Jest</a> for unit testing.</li>
+</ul>
+<h2 id="installation" class="tsd-anchor-link">Installation<a href="#installation" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<ol>
+<li>Clone this repository or download the source code.</li>
+<li>Navigate to the project folder:<pre><code class="bash"><span class="hl-0">cd</span><span class="hl-1"> </span><span class="hl-2">gephix3d-project</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+<li>Install project dependencies:<pre><code class="bash"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">install</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+<li>Start the project using Vite (more information about Vite is provided in the following sections):<pre><code class="bash"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">dev</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+<li>Open <code>http://localhost:3001</code>, this should show you the Graphix3D UI.</li>
+</ol>
+<h2 id="running-the-project-with-vite" class="tsd-anchor-link">Running the Project with Vite<a href="#running-the-project-with-vite" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>This project uses <a href="https://vitejs.dev/">Vite</a> as the build tool and development server.</p>
+<p>Vite automatically monitors changes in your project files (e.g., <code>.ts</code>, <code>.html</code>, <code>.css</code>) and updates the development server in real-time. This means you don’t need to manually restart the server when making changes to your code.</p>
+<h3 id="development-server" class="tsd-anchor-link">Development Server<a href="#development-server" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>By default, the development server runs on <strong>port 3001</strong>. To start the server, run:</p>
+<pre><code class="bash"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">dev</span>
+</code><button type="button">Copy</button></pre>
+
+<p>This will start the Vite development server, typically on <code>http://localhost:3001</code>. Open this URL in your browser to view the project.</p>
+<h4 id="when-to-restart-the-server" class="tsd-anchor-link">When to Restart the Server<a href="#when-to-restart-the-server" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h4>
+<p>Restarting the Vite server is only necessary if you make changes to the <code>vite.config.ts</code> file. To restart the server:</p>
+<ol>
+<li>Stop the running server by pressing <code>Ctrl + C</code> in the terminal where the server is active.</li>
+<li>Restart the server by running:<pre><code class="bash"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">dev</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+</ol>
+<h4 id="changing-the-default-port" class="tsd-anchor-link">Changing the Default Port<a href="#changing-the-default-port" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h4>
+<p>If you want to use a different port, you can modify the <code>vite.config.ts</code> file. Look for the <code>server</code> configuration and update the <code>port</code> value. For example:</p>
+<pre><code class="typescript"><span class="hl-3">import</span><span class="hl-1"> { </span><span class="hl-4">defineConfig</span><span class="hl-1"> } </span><span class="hl-3">from</span><span class="hl-1"> </span><span class="hl-2">&#39;vite&#39;</span><span class="hl-1">;</span><br/><br/><span class="hl-3">export</span><span class="hl-1"> </span><span class="hl-3">default</span><span class="hl-1"> </span><span class="hl-0">defineConfig</span><span class="hl-1">({</span><br/><span class="hl-1">  </span><span class="hl-4">server:</span><span class="hl-1"> {</span><br/><span class="hl-1">    </span><span class="hl-4">port:</span><span class="hl-1"> </span><span class="hl-5">4000</span><span class="hl-1">, </span><span class="hl-6">// Change this to your desired port</span><br/><span class="hl-1">  },</span><br/><span class="hl-1">  </span><span class="hl-4">build:</span><span class="hl-1"> {</span><br/><span class="hl-1">    </span><span class="hl-4">outDir:</span><span class="hl-1"> </span><span class="hl-2">&#39;dist&#39;</span><span class="hl-1">,</span><br/><span class="hl-1">  },</span><br/><span class="hl-1">});</span>
+</code><button type="button">Copy</button></pre>
+
+<p>After making this change, restart the development server, and it will use the new port.</p>
+<h3 id="building-for-production" class="tsd-anchor-link">Building for Production<a href="#building-for-production" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>To create an optimized production build of the project, run:</p>
+<pre><code class="bash"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">build</span>
+</code><button type="button">Copy</button></pre>
+
+<p>The production-ready files will be generated in the <code>dist</code> folder.</p>
+<h3 id="previewing-the-production-build" class="tsd-anchor-link">Previewing the Production Build<a href="#previewing-the-production-build" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>After building the project, you can preview the production build locally by running:</p>
+<pre><code class="bash"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">preview</span>
+</code><button type="button">Copy</button></pre>
+
+<p>This will serve the production build on a local server, allowing you to test the final output.</p>
+<hr>
+<h2 id="generating-api-documentation" class="tsd-anchor-link">Generating API Documentation<a href="#generating-api-documentation" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>The library architecture and source code are comprehensively documented using standard TSDoc conventions. You can automatically compile a complete, interactive HTML documentation portal using <a href="https://typedoc.org/">TypeDoc</a>.</p>
+<p>To generate the documentation, execute the following command from the root directory of the project:</p>
+<pre><code class="bash"><span class="hl-0">npx</span><span class="hl-1"> </span><span class="hl-2">typedoc</span><span class="hl-1"> </span><span class="hl-7">--entryPointStrategy</span><span class="hl-1"> </span><span class="hl-2">expand</span><span class="hl-1"> </span><span class="hl-7">--out</span><span class="hl-1"> </span><span class="hl-2">docs</span><span class="hl-1"> </span><span class="hl-2">./src</span>
+</code><button type="button">Copy</button></pre>
+
+<p><em>Note: The <code>npx</code> command ensures that the <code>typedoc</code> package is automatically fetched and executed without requiring a permanent global installation.</em></p>
+<p>Once the process finishes, a new <code>docs</code> directory will be generated in your project root. Simply open the <code>docs/index.html</code> file in any modern web browser to interactively explore all classes, methods (CallSignatures), factories, and layout configurations.</p>
+<hr>
+<h2 id="generating-uml-diagrams" class="tsd-anchor-link">Generating UML Diagrams<a href="#generating-uml-diagrams" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>To generate diagrams using <code>tsuml2</code>, follow these steps:</p>
+<ol>
+<li>Install <code>tsuml2</code> globally:<pre><code class="bash"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">install</span><span class="hl-1"> </span><span class="hl-7">-g</span><span class="hl-1"> </span><span class="hl-2">tsuml2</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+<li>Generate the UML diagrams:<pre><code class="bash"><span class="hl-0">tsuml2</span><span class="hl-1"> </span><span class="hl-7">--config</span><span class="hl-1"> </span><span class="hl-2">&quot;./tsuml2.config.json&quot;</span><span class="hl-1"> </span><span class="hl-7">--glob</span><span class="hl-1"> </span><span class="hl-2">&quot;./src/**/*.ts&quot;</span>
+</code><button type="button">Copy</button></pre>
+
+This command will scan the <code>src</code> directory and output the diagrams to the <code>diagrams</code> folder.</li>
+<li>Open the generated diagrams to visualize your project's structure.</li>
+</ol>
+<p>For more information on <code>tsuml2</code>, visit the <a href="https://github.com/demike/TsUML2">tsuml2 GitHub repository</a>.</p>
+<hr>
+<h2 id="updating-input-example-files-from-gephi-files" class="tsd-anchor-link">Updating Input Example Files from Gephi Files<a href="#updating-input-example-files-from-gephi-files" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>The files in the <code>tests/data/input_examples/gephi</code> folder are used to generate files in other formats (CSV, GML, GraphML, GEXF, etc.) within the <code>./tests/data/input_examples</code> directory. These generated files are organized into subfolders named <code>csv</code>, <code>gml</code>, <code>graphml</code>, <code>gexf</code>, and so on.</p>
+<p>To update the input files—such as when you've added new files or updated existing ones in the <code>tests/data/input_examples/gephi</code> directory—execute the following command from the root directory of this project:</p>
+<pre><code class="bash"><span class="hl-0">./tests/data/graphix-gephi-exporter/mvnw</span><span class="hl-1"> </span><span class="hl-2">compile</span><span class="hl-1"> </span><span class="hl-2">exec:java</span><span class="hl-1"> </span><span class="hl-7">-f</span><span class="hl-1"> </span><span class="hl-2">./tests/data/graphix-gephi-exporter/pom.xml</span><span class="hl-1"> </span><span class="hl-7">-Dexec.args=</span><span class="hl-2">&quot;./tests/data/input_examples/gephi ./tests/data/input_examples/&quot;</span>
+</code><button type="button">Copy</button></pre>
+
+<p>This command runs the Java application defined in the specified <code>pom.xml</code> file, passing the paths to the <code>gephi</code> folder and the <code>input_examples</code> folder as arguments. The application processes the files in the <code>gephi</code> folder and generates the corresponding files in the appropriate subfolders within <code>input_examples</code>.</p>
+<p>Ensure that the paths provided are correct and relative to the root directory of your project.</p>
+<h2 id="git-branching-and-merging-guide" class="tsd-anchor-link">Git Branching and Merging Guide<a href="#git-branching-and-merging-guide" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>This guide provides instructions on how to create a new branch in a Git repository, switch to it, and merge it back into the main branch.</p>
+<h3 id="prerequisites-1" class="tsd-anchor-link">Prerequisites<a href="#prerequisites-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul>
+<li>Git installed on your system.</li>
+<li>A cloned Git repository.</li>
+<li>Basic understanding of Git commands.</li>
+</ul>
+<h3 id="creating-a-new-branch" class="tsd-anchor-link">Creating a New Branch<a href="#creating-a-new-branch" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ol>
+<li>
+<p><strong>Check the current branch:</strong></p>
+<pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">branch</span>
+</code><button type="button">Copy</button></pre>
+
+<p>This will list all existing branches and highlight the current branch.</p>
+</li>
+<li>
+<p><strong>Create a new branch:</strong></p>
+<pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">branch</span><span class="hl-1"> &lt;</span><span class="hl-2">branch-nam</span><span class="hl-1">e&gt;</span>
+</code><button type="button">Copy</button></pre>
+
+<p>Replace <code>&lt;branch-name&gt;</code> with a meaningful name for your branch.</p>
+</li>
+<li>
+<p><strong>Switch to the new branch:</strong></p>
+<pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">checkout</span><span class="hl-1"> &lt;</span><span class="hl-2">branch-nam</span><span class="hl-1">e&gt;</span>
+</code><button type="button">Copy</button></pre>
+
+<p>Alternatively, you can create and switch in one step:</p>
+<pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">checkout</span><span class="hl-1"> </span><span class="hl-7">-b</span><span class="hl-1"> &lt;</span><span class="hl-2">branch-nam</span><span class="hl-1">e&gt;</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+</ol>
+<h3 id="making-changes-and-committing" class="tsd-anchor-link">Making Changes and Committing<a href="#making-changes-and-committing" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ol>
+<li><strong>Make modifications</strong> to the files in your repository.</li>
+<li><strong>Add changes to staging area:</strong><pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">add</span><span class="hl-1"> </span><span class="hl-2">.</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+<li><strong>Commit the changes:</strong><pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">commit</span><span class="hl-1"> </span><span class="hl-7">-m</span><span class="hl-1"> </span><span class="hl-2">&quot;Description of changes&quot;</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+</ol>
+<h3 id="merging-the-branch-into-main" class="tsd-anchor-link">Merging the Branch into Main<a href="#merging-the-branch-into-main" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ol>
+<li><strong>Switch to the main branch:</strong><pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">checkout</span><span class="hl-1"> </span><span class="hl-2">main</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+<li><strong>Update the main branch:</strong><pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">pull</span><span class="hl-1"> </span><span class="hl-2">origin</span><span class="hl-1"> </span><span class="hl-2">main</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+<li><strong>Merge the branch:</strong><pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">merge</span><span class="hl-1"> &lt;</span><span class="hl-2">branch-nam</span><span class="hl-1">e&gt;</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+<li><strong>Resolve merge conflicts (if any):</strong>
+<ul>
+<li>Open conflicting files and manually resolve issues.</li>
+<li>After resolving, stage the resolved files:<pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">add</span><span class="hl-1"> &lt;</span><span class="hl-2">file-nam</span><span class="hl-1">e&gt;</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+<li>Complete the merge:<pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">commit</span><span class="hl-1"> </span><span class="hl-7">-m</span><span class="hl-1"> </span><span class="hl-2">&quot;Resolved merge conflicts&quot;</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+</ul>
+</li>
+<li><strong>Push merged changes to the main branch</strong>
+<ul>
+<li>After the merge and once every conflict has been resolved, push the changes using the following command:<pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">push</span><span class="hl-1"> </span><span class="hl-2">origin</span><span class="hl-1"> </span><span class="hl-2">main</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+</ul>
+</li>
+</ol>
+<h3 id="deleting-the-merged-branch" class="tsd-anchor-link">Deleting the Merged Branch<a href="#deleting-the-merged-branch" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>Once the branch has been merged, it can be deleted:</p>
+<ol>
+<li><strong>Delete the branch locally:</strong><pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">branch</span><span class="hl-1"> </span><span class="hl-7">-d</span><span class="hl-1"> &lt;</span><span class="hl-2">branch-nam</span><span class="hl-1">e&gt;</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+<li><strong>Delete the branch remotely (if pushed to remote):</strong><pre><code class="sh"><span class="hl-0">git</span><span class="hl-1"> </span><span class="hl-2">push</span><span class="hl-1"> </span><span class="hl-2">origin</span><span class="hl-1"> </span><span class="hl-7">--delete</span><span class="hl-1"> &lt;</span><span class="hl-2">branch-nam</span><span class="hl-1">e&gt;</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+</ol>
+<h3 id="graph-readers" class="tsd-anchor-link">Graph Readers<a href="#graph-readers" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>A <strong>graph reader</strong> in the context of this project is a class that allows reading a file in a specific graph representation format (such as GEXF or GML) to construct a <code>Graph</code>. The following sections describe how to add a new graph reader and how to implement its test cases.</p>
+<h4 id="creating-a-new-graph-reader" class="tsd-anchor-link">Creating a New Graph Reader<a href="#creating-a-new-graph-reader" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h4>
+<ol>
+<li>
+<p>Create a new file in the <code>lib/readers/impl</code> folder following the naming convention <code>&lt;Format&gt;GraphReader.ts</code>.</p>
+</li>
+<li>
+<p>Declare a class whose name follows the convention <code>&lt;Format&gt;GraphReader</code>.</p>
+</li>
+<li>
+<p>Extend the class from one of the following base classes:</p>
+<ul>
+<li><code>AbstractSingleFileGraphReader</code>: If the graph creation requires reading a single file (as in GEXF or GML). In this case, you must override the method <code>parseGraphFromString</code>.</li>
+<li><code>AbstractDoubleFileGraphReader</code>: If the graph creation requires reading two files (as in Pajek or CSV, which require one file for nodes and another for edges). In this case, you must override the method <code>parseGraphFromStrings</code>.</li>
+</ul>
+</li>
+</ol>
+<h4 id="creating-a-test-for-the-graph-reader" class="tsd-anchor-link">Creating a Test for the Graph Reader<a href="#creating-a-test-for-the-graph-reader" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h4>
+<ol>
+<li>
+<p>Create a new file in the <code>tests/lib/readers/</code> folder following the naming convention <code>&lt;Format&gt;GraphReader.test.ts</code>.</p>
+</li>
+<li>
+<p>Copy example files of the format that the reader will process into the <code>tests/data/input_examples/&lt;Format&gt;</code> folder. For each example file added, ensure there is a corresponding JSON representation of the same graph in the <code>tests/data/input_examples/json</code> folder.</p>
+<p><strong>Note:</strong> It is possible to generate multiple example formats based on the files in the <code>.tests/data/input_examples/gephi</code> folder. To do so, follow the instructions in the <em>Updating Input Example Files from Gephi Files</em> section.</p>
+</li>
+<li>
+<p>If the graph reader extends <code>AbstractSingleFileGraphReader</code>, copy the code from <code>GEXFGraphReader.test.ts</code>. If it extends <code>AbstractDoubleFileGraphReader</code>, copy the code from <code>CSVGraphReader.test.ts</code>.</p>
+</li>
+<li>
+<p>Modify the copied test code by adjusting the following:</p>
+<ul>
+<li>The <code>graphReader</code> variable to use an instance of the graph reader being tested.</li>
+<li>The file paths used in the test (<code>graphFilePaths</code>, <code>nodeFilePaths</code>, or <code>edgeFilePaths</code>).</li>
+<li>Comment/uncomment the tests inside the <code>nonStandardNodeTests</code> and <code>nonStandardEdgeTests</code> functions as needed. These tests check if a graph contains attributes such as color, size, and weight, but not all formats support storing this information.</li>
+<li>The description at the bottom within the <code>describe</code> function.</li>
+</ul>
+</li>
+<li>
+<p>Run the test using VSCode (right-click and select <em>Run related Jest test</em>) or alternatively run <code>npm test</code> in the terminal.</p>
+</li>
+</ol>
+<h3 id="additional-notes" class="tsd-anchor-link">Additional Notes<a href="#additional-notes" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul>
+<li>Always pull the latest changes before merging to avoid conflicts.</li>
+<li>Use <code>git status</code> frequently to check your current state.</li>
+<li>Use <code>git log --oneline --graph</code> to visualize the branch history.</li>
+</ul>
+<p>For more details, visit the <a href="https://git-scm.com/doc">official Git documentation</a>.</p>
+<h2 id="license" class="tsd-anchor-link">License<a href="#license" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>This project is licensed under the <a href="LICENSE">MIT</a> license.</p>
+<hr>
+<p>Thank you for using this project!</p>
+<hr>
+</div></div><div class="col-sidebar"><div class="page-menu"><div class="tsd-navigation settings"><details class="tsd-accordion"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg><h3>Settings</h3></summary><div class="tsd-accordion-details"><div class="tsd-filter-visibility"><span class="settings-label">Member Visibility</span><ul id="tsd-filter-options"><li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-protected" name="protected"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Protected</span></label></li><li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-inherited" name="inherited" checked/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Inherited</span></label></li><li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-external" name="external"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>External</span></label></li></ul></div><div class="tsd-theme-toggle"><label class="settings-label" for="tsd-theme">Theme</label><select id="tsd-theme"><option value="os">OS</option><option value="light">Light</option><option value="dark">Dark</option></select></div></div></details></div><details open class="tsd-accordion tsd-page-navigation"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg><h3>On This Page</h3></summary><div class="tsd-accordion-details"><a href="#graphix3d"><span>Graphix3<wbr/>D</span></a><ul><li><a href="#prerequisites"><span>Prerequisites</span></a></li><li><a href="#installation"><span>Installation</span></a></li><li><a href="#running-the-project-with-vite"><span>Running the <wbr/>Project with <wbr/>Vite</span></a></li><li><ul><li><a href="#development-server"><span>Development <wbr/>Server</span></a></li><li><ul><li><a href="#when-to-restart-the-server"><span>When to <wbr/>Restart the <wbr/>Server</span></a></li><li><a href="#changing-the-default-port"><span>Changing the <wbr/>Default <wbr/>Port</span></a></li></ul></li><li><a href="#building-for-production"><span>Building for <wbr/>Production</span></a></li><li><a href="#previewing-the-production-build"><span>Previewing the <wbr/>Production <wbr/>Build</span></a></li></ul></li><li><a href="#generating-api-documentation"><span>Generating <wbr/>API <wbr/>Documentation</span></a></li><li><a href="#generating-uml-diagrams"><span>Generating <wbr/>UML <wbr/>Diagrams</span></a></li><li><a href="#updating-input-example-files-from-gephi-files"><span>Updating <wbr/>Input <wbr/>Example <wbr/>Files from <wbr/>Gephi <wbr/>Files</span></a></li><li><a href="#git-branching-and-merging-guide"><span>Git <wbr/>Branching and <wbr/>Merging <wbr/>Guide</span></a></li><li><ul><li><a href="#prerequisites-1"><span>Prerequisites</span></a></li><li><a href="#creating-a-new-branch"><span>Creating a <wbr/>New <wbr/>Branch</span></a></li><li><a href="#making-changes-and-committing"><span>Making <wbr/>Changes and <wbr/>Committing</span></a></li><li><a href="#merging-the-branch-into-main"><span>Merging the <wbr/>Branch into <wbr/>Main</span></a></li><li><a href="#deleting-the-merged-branch"><span>Deleting the <wbr/>Merged <wbr/>Branch</span></a></li><li><a href="#graph-readers"><span>Graph <wbr/>Readers</span></a></li><li><ul><li><a href="#creating-a-new-graph-reader"><span>Creating a <wbr/>New <wbr/>Graph <wbr/>Reader</span></a></li><li><a href="#creating-a-test-for-the-graph-reader"><span>Creating a <wbr/>Test for the <wbr/>Graph <wbr/>Reader</span></a></li></ul></li><li><a href="#additional-notes"><span>Additional <wbr/>Notes</span></a></li></ul></li><li><a href="#license"><span>License</span></a></li></ul></div></details></div><div class="site-menu"><nav class="tsd-navigation"><a href="modules.html">Graphix3D API - v1.0.0</a><ul class="tsd-small-nested-navigation" id="tsd-nav-container"><li>Loading...</li></ul></nav></div></div></div><footer></footer><div class="overlay"></div></body></html>

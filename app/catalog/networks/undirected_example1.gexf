@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gexf xmlns="http://gexf.net/1.3" version="1.3" xmlns:viz="http://gexf.net/1.3/viz" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://gexf.net/1.3 http://gexf.net/1.3/gexf.xsd">
+  <meta lastmodifieddate="2025-02-25">
+    <creator>Apache NetBeans Platform Dev (Build {0})</creator>
+    <title></title>
+    <description></description>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static">
+    <attributes class="node" mode="static">
+      <attribute id="double_attribute" title="double attribute" type="double"/>
+      <attribute id="integer_attribute" title="integer attribute" type="integer"/>
+      <attribute id="string_attribute" title="string attribute" type="string"/>
+      <attribute id="boolean_attribute" title="boolean attribute" type="boolean"/>
+    </attributes>
+    <attributes class="edge" mode="static">
+      <attribute id="string_attribute" title="string attribute" type="string"/>
+      <attribute id="int_attribute" title="int attribute" type="integer"/>
+      <attribute id="double_attribute" title="double attribute" type="double"/>
+      <attribute id="boolean_attribute" title="boolean attribute" type="boolean"/>
+    </attributes>
+    <nodes>
+      <node id="0" label="node A">
+        <attvalues>
+          <attvalue for="boolean_attribute" value="true"/>
+        </attvalues>
+        <viz:size value="60.0"/>
+        <viz:position x="-995.0776" y="770.4685"/>
+        <viz:color r="0" g="109" b="44"/>
+      </node>
+      <node id="1" label="node B">
+        <attvalues>
+          <attvalue for="double_attribute" value="1.0E307"/>
+          <attvalue for="integer_attribute" value="1"/>
+          <attvalue for="string_attribute" value="string 1"/>
+          <attvalue for="boolean_attribute" value="false"/>
+        </attvalues>
+        <viz:size value="37.5"/>
+        <viz:position x="-1022.99774" y="-1659.9442"/>
+        <viz:color r="169" g="221" b="207"/>
+      </node>
+      <node id="2" label="node C">
+        <attvalues>
+          <attvalue for="double_attribute" value="2.0E307"/>
+          <attvalue for="integer_attribute" value="2"/>
+          <attvalue for="string_attribute" value="string 2"/>
+          <attvalue for="boolean_attribute" value="true"/>
+        </attvalues>
+        <viz:size value="37.5"/>
+        <viz:position x="2565.2288" y="-1636.7119"/>
+        <viz:color r="169" g="221" b="207"/>
+      </node>
+      <node id="3" label="node D">
+        <attvalues>
+          <attvalue for="double_attribute" value="3.0E307"/>
+          <attvalue for="integer_attribute" value="3"/>
+          <attvalue for="string_attribute" value="string 3"/>
+          <attvalue for="boolean_attribute" value="false"/>
+        </attvalues>
+        <viz:size value="37.5"/>
+        <viz:position x="2267.31" y="734.7766"/>
+        <viz:color r="169" g="221" b="207"/>
+      </node>
+      <node id="4" label="node E">
+        <attvalues>
+          <attvalue for="double_attribute" value="4.0E307"/>
+          <attvalue for="integer_attribute" value="4"/>
+          <attvalue for="string_attribute" value="string 4"/>
+          <attvalue for="boolean_attribute" value="true"/>
+        </attvalues>
+        <viz:size value="30.0"/>
+        <viz:position x="-2814.4631" y="1791.4111"/>
+        <viz:color r="237" g="248" b="251"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="0" source="0" target="0" label="label A-A">
+        <viz:color r="27" g="27" b="255"/>
+        <attvalues>
+          <attvalue for="string_attribute" value="string 0-0"/>
+          <attvalue for="int_attribute" value="0"/>
+          <attvalue for="double_attribute" value="0.0"/>
+          <attvalue for="boolean_attribute" value="true"/>
+        </attvalues>
+      </edge>
+      <edge id="2" source="0" target="1" label="label A-B">
+        <viz:color r="27" g="27" b="255"/>
+        <attvalues>
+          <attvalue for="string_attribute" value="string 0-1"/>
+          <attvalue for="int_attribute" value="20"/>
+          <attvalue for="double_attribute" value="2.2"/>
+          <attvalue for="boolean_attribute" value="true"/>
+        </attvalues>
+      </edge>
+      <edge id="3" source="1" target="2" label="label B-C">
+        <viz:color r="27" g="27" b="255"/>
+        <attvalues>
+          <attvalue for="string_attribute" value="string 1-2"/>
+          <attvalue for="int_attribute" value="30"/>
+          <attvalue for="double_attribute" value="3.3"/>
+          <attvalue for="boolean_attribute" value="false"/>
+        </attvalues>
+      </edge>
+      <edge id="7" source="3" target="0" label="label C-A">
+        <viz:color r="27" g="27" b="255"/>
+        <attvalues>
+          <attvalue for="string_attribute" value="string 3-0"/>
+          <attvalue for="int_attribute" value="70"/>
+          <attvalue for="double_attribute" value="7.7"/>
+        </attvalues>
+      </edge>
+      <edge id="6" source="2" target="3" label="label B-C">
+        <viz:color r="27" g="27" b="255"/>
+        <attvalues>
+          <attvalue for="string_attribute" value="string 2-3"/>
+          <attvalue for="int_attribute" value="60"/>
+          <attvalue for="double_attribute" value="6.6"/>
+          <attvalue for="boolean_attribute" value="true"/>
+        </attvalues>
+      </edge>
+      <edge id="9" source="0" target="4" label="label A-E">
+        <viz:color r="27" g="27" b="255"/>
+        <attvalues>
+          <attvalue for="string_attribute" value="string 0-4"/>
+          <attvalue for="int_attribute" value="90"/>
+          <attvalue for="double_attribute" value="9.9"/>
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
